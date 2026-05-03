@@ -710,6 +710,13 @@ export default {
         })
         .catch((error) => this.$message.error(error))
     }
+  },
+  watch: {
+    showTemplateModal(val) {
+      if (val) {
+        this.loadTemplates()
+      }
+    }
   }
 }
 </script>

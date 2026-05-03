@@ -11,8 +11,8 @@ class Paper(models.Model):
 	template_category = models.CharField(max_length=64, default='', blank=True)
 	template_description = models.TextField(default='', blank=True)
 	responsible_user = models.CharField(max_length=128, default='', blank=True)
-	created_at = models.DateTimeField(auto_now_add=True)
-	updated_at = models.DateTimeField(auto_now=True)
+	created_at = models.DateTimeField(auto_now_add=True, null=True, blank=True)
+	updated_at = models.DateTimeField(auto_now=True, null=True, blank=True)
 
 class Question_select(models.Model):
 	paper = models.ForeignKey(Paper, on_delete=models.CASCADE)

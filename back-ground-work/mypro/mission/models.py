@@ -18,8 +18,8 @@ class Task(models.Model):
     paper_title = models.CharField(max_length=128, default='', blank=True)
     total_responses_needed = models.IntegerField(default=0)
     current_responses = models.IntegerField(default=0)
-    created_at = models.DateTimeField(auto_now_add=True)
-    updated_at = models.DateTimeField(auto_now=True)
+    created_at = models.DateTimeField(auto_now_add=True, null=True, blank=True)
+    updated_at = models.DateTimeField(auto_now=True, null=True, blank=True)
     deadline = models.DateTimeField(null=True, blank=True)
     
     def get_completion_rate(self):
