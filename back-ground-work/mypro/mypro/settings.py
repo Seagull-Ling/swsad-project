@@ -56,10 +56,12 @@ CORS_ORIGIN_ALLOW_ALL = True
 
 ROOT_URLCONF = 'mypro.urls'
 
+FRONTEND_DIST_DIR = os.path.join(BASE_DIR, '..', '..', 'fore-ground-work', 'frontend', 'dist')
+
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': ['dist'],
+        'DIRS': [FRONTEND_DIST_DIR],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
@@ -127,5 +129,5 @@ STATIC_URL = '/static/'
 
 # Add for vuejs
 STATICFILES_DIRS = [
-    os.path.join(BASE_DIR, "dist/static"),
+    os.path.join(FRONTEND_DIST_DIR, "static"),
 ]
