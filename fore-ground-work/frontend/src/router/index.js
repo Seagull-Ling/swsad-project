@@ -14,6 +14,12 @@ import FillQn from '@/components/questionnaire/FillQn.vue'
 import MyQnList from '@/components/questionnaire/MyQnList.vue'
 import EditQn from '@/components/questionnaire/EditQn.vue'
 
+import Recommendations from '@/components/recommendations/Recommendations.vue'
+import Dashboard from '@/components/dashboard/Dashboard.vue'
+import PaperStatistics from '@/components/dashboard/PaperStatistics.vue'
+import Analysis from '@/components/analysis/Analysis.vue'
+import DataCleaning from '@/components/analysis/DataCleaning.vue'
+
 import TaskHome from '@/components/task/TaskHome.vue'
 import TaskList from '@/components/task/TaskList.vue'
 import NewTask from '@/components/task/NewTask.vue'
@@ -31,14 +37,17 @@ export default new Router({
       redirect: '/guide/home',
       children: [
         { path: 'home', name: 'home', component: Home },
-        // qn
         { path: 'qnHome', name: 'qnHome', component: QnHome },
         { path: 'newQn', name: 'newQn', component: NewQn },
         { path: 'allQnList', name: 'allQnList', component: AllQnList },
         { path: 'fillQn', name: 'fillQn', component: FillQn },
         { path: 'myQnList', name: 'myQnList', component: MyQnList },
         { path: 'editQn', name: 'editQn', component: EditQn },
-        // task
+        { path: 'recommendations', name: 'recommendations', component: Recommendations },
+        { path: 'dashboard', name: 'dashboard', component: Dashboard },
+        { path: 'paperStatistics', name: 'paperStatistics', component: PaperStatistics },
+        { path: 'analysis', name: 'analysis', component: Analysis },
+        { path: 'dataCleaning', name: 'dataCleaning', component: DataCleaning },
         { path: 'taskHome', name: 'taskHome', component: TaskHome },
         { path: 'taskList', name: 'taskList', component: TaskList },
         { path: 'newTask', name: 'newTask', component: NewTask },
